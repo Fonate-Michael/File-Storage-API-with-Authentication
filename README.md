@@ -147,7 +147,7 @@ curl -X DELETE http://localhost:8000/files/<file-id> -H "Authorization: Bearer <
 Fork, make changes, and submit a PR. Keep it fun!
 
 ## License
-MIT (or whatever you prefer).
+MIT
 
 ---
 Built with ❤️ in Go. Hehehe, mini Dropbox vibes! 🚀
